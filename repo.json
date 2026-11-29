@@ -12,8 +12,8 @@
       "job icons"
     ],
     "InternalName": "PartyIconsEvolved",
-    "AssemblyVersion": "1.1.0.0",
-    "TestingAssemblyVersion": "1.1.0.0",
+    "AssemblyVersion": "1.1.1.0",
+    "TestingAssemblyVersion": "1.1.1.0",
     "RepoUrl": "https://github.com/EvolvedXIV/party-icons-evolved",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -21,10 +21,10 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": 1795934232,
-    "DownloadLinkInstall": "https://github.com/EvolvedXIV/party-icons-evolved/releases/download/v1.1.0.0/PartyIconsEvolved.zip",
-    "DownloadLinkUpdate": "https://github.com/EvolvedXIV/party-icons-evolved/releases/download/v1.1.0.0/PartyIconsEvolved.zip",
-    "DownloadLinkTesting": "https://github.com/EvolvedXIV/party-icons-evolved/releases/download/v1.1.0.0/PartyIconsEvolved.zip"
+    "LastUpdate": 1795936611,
+    "DownloadLinkInstall": "https://github.com/EvolvedXIV/party-icons-evolved/releases/download/v1.1.1.0/PartyIconsEvolved.zip",
+    "DownloadLinkUpdate": "https://github.com/EvolvedXIV/party-icons-evolved/releases/download/v1.1.1.0/PartyIconsEvolved.zip",
+    "DownloadLinkTesting": "https://github.com/EvolvedXIV/party-icons-evolved/releases/download/v1.1.1.0/PartyIconsEvolved.zip"
   },
   {
     "Author": "EvolvedXIV",
