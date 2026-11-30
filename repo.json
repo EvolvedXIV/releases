@@ -3,7 +3,7 @@
     "Author": "EvolvedXIV",
     "Name": "Party Icons Evolved",
     "Punchline": "Highly customizable job icons and raid role indicators on party nameplates.",
-    "Description": "Customises the nameplates above your party members using the game's own nameplate UI.\n\n- Show or hide the name, shorten it to a maximum length (on top of the game's own Display Name Settings) and recolour it.\n- Add a job icon with configurable style, position and size.\n- Add a raid role indicator (MT, OT, H1, H2, M1, M2, R1, R2) with configurable colours.\n- Roles are assigned automatically, by a party chat message that contains only the role (e.g. \"M1\"), or from the right-click menu.\n\nOpen the settings with /pie.",
+    "Description": "Customises the nameplates above your party members using the game's own nameplate UI.\n\n- Show or hide the name, shorten it to a maximum length (on top of the game's own Display Name Settings) and recolour it.\n- Add a job icon with configurable style, position and size.\n- Add a raid role indicator (MT, OT, H1, H2, M1, M2, R1, R2, with up to six of each role for alliances, or Eastern D1-D7) with configurable colours.\n- Roles are assigned automatically by job priority and party list order, by a party chat message that contains only the role (e.g. \"M1\"), from the right-click menu, or by clicking the role shown beside the party list.\n\nOpen the settings with /pie.",
     "Tags": [
       "UI",
       "nameplate",
@@ -12,8 +12,8 @@
       "job icons"
     ],
     "InternalName": "PartyIconsEvolved",
-    "AssemblyVersion": "1.0.1.0",
-    "TestingAssemblyVersion": "1.0.1.0",
+    "AssemblyVersion": "1.1.4.0",
+    "TestingAssemblyVersion": "1.1.4.0",
     "RepoUrl": "https://github.com/EvolvedXIV/party-icons-evolved",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -21,10 +21,10 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": 1794886723,
-    "DownloadLinkInstall": "https://github.com/EvolvedXIV/party-icons-evolved/releases/download/v1.0.1.0/PartyIconsEvolved.zip",
-    "DownloadLinkUpdate": "https://github.com/EvolvedXIV/party-icons-evolved/releases/download/v1.0.1.0/PartyIconsEvolved.zip",
-    "DownloadLinkTesting": "https://github.com/EvolvedXIV/party-icons-evolved/releases/download/v1.0.1.0/PartyIconsEvolved.zip"
+    "LastUpdate": 1795940001,
+    "DownloadLinkInstall": "https://github.com/EvolvedXIV/party-icons-evolved/releases/download/v1.1.4.0/PartyIconsEvolved.zip",
+    "DownloadLinkUpdate": "https://github.com/EvolvedXIV/party-icons-evolved/releases/download/v1.1.4.0/PartyIconsEvolved.zip",
+    "DownloadLinkTesting": "https://github.com/EvolvedXIV/party-icons-evolved/releases/download/v1.1.4.0/PartyIconsEvolved.zip"
   },
   {
     "Author": "EvolvedXIV",
@@ -52,5 +52,37 @@
     "DownloadLinkInstall": "https://github.com/EvolvedXIV/job-gauge-evolved/releases/download/v0.3.1.0/JobGaugeEvolved.zip",
     "DownloadLinkUpdate": "https://github.com/EvolvedXIV/job-gauge-evolved/releases/download/v0.3.1.0/JobGaugeEvolved.zip",
     "DownloadLinkTesting": "https://github.com/EvolvedXIV/job-gauge-evolved/releases/download/v0.3.1.0/JobGaugeEvolved.zip"
+  },
+  {
+    "Author": "Styr1x - EvolvedXIV Fix",
+    "Name": "Browsingway Evolved",
+    "Punchline": "Browser overlays rendered in-game.",
+    "Description": "Renders browser overlays in-game to enable playing in fullscreen (and G-SYNC) while having access to ACT overlays.\nUse the settings button below or the '/bw config' command to configure.\nBased on the BrowserHost plugin by ackwell.",
+    "Changelog": "- Overlays recover after the render process restarts, instead of staying on the error screen until the plugin is toggled\n- Renamed to Browsingway Evolved (internal name BrowsingwayEvolved) so it can be installed from the EvolvedXIV repository\n- Fix the render process randomly failing to start (FileNotFoundException when opening its IPC channel), which needed a game restart to recover\n- Api 15\n",
+    "Tags": [
+      "framework",
+      "browser",
+      "inlay",
+      "overlay",
+      "chromium",
+      "act",
+      "youtube",
+      "website",
+      "video"
+    ],
+    "InternalName": "BrowsingwayEvolved",
+    "AssemblyVersion": "1.7.5",
+    "TestingAssemblyVersion": "1.7.5",
+    "RepoUrl": "https://github.com/EvolvedXIV/Browsingway",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "DownloadCount": 0,
+    "LastUpdate": 1795396435,
+    "DownloadLinkInstall": "https://github.com/EvolvedXIV/Browsingway/releases/download/v1.7.5.0/BrowsingwayEvolved.zip",
+    "DownloadLinkUpdate": "https://github.com/EvolvedXIV/Browsingway/releases/download/v1.7.5.0/BrowsingwayEvolved.zip",
+    "DownloadLinkTesting": "https://github.com/EvolvedXIV/Browsingway/releases/download/v1.7.5.0/BrowsingwayEvolved.zip"
   }
 ]
