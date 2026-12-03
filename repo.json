@@ -96,8 +96,8 @@
       "Friends"
     ],
     "InternalName": "Pearlbook",
-    "AssemblyVersion": "0.0.1.0",
-    "TestingAssemblyVersion": "0.0.1.0",
+    "AssemblyVersion": "0.0.2.0",
+    "TestingAssemblyVersion": "0.0.2.0",
     "RepoUrl": "https://github.com/EvolvedXIV/pearlbook",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -105,9 +105,9 @@
     "IsHide": "False",
     "IsTestingExclusive": "True",
     "DownloadCount": 0,
-    "LastUpdate": 1796263938,
-    "DownloadLinkInstall": "https://github.com/EvolvedXIV/pearlbook/releases/download/v0.0.1.0-testing/Pearlbook.zip",
-    "DownloadLinkUpdate": "https://github.com/EvolvedXIV/pearlbook/releases/download/v0.0.1.0-testing/Pearlbook.zip",
-    "DownloadLinkTesting": "https://github.com/EvolvedXIV/pearlbook/releases/download/v0.0.1.0-testing/Pearlbook.zip"
+    "LastUpdate": 1796264632,
+    "DownloadLinkInstall": "https://github.com/EvolvedXIV/pearlbook/releases/download/v0.0.2.0-testing/Pearlbook.zip",
+    "DownloadLinkUpdate": "https://github.com/EvolvedXIV/pearlbook/releases/download/v0.0.2.0-testing/Pearlbook.zip",
+    "DownloadLinkTesting": "https://github.com/EvolvedXIV/pearlbook/releases/download/v0.0.2.0-testing/Pearlbook.zip"
   }
 ]
