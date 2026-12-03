@@ -122,19 +122,19 @@
       "accessibility"
     ],
     "InternalName": "Lightmouse",
-    "AssemblyVersion": "0.1.5.0",
-    "TestingAssemblyVersion": "0.1.5.0",
+    "AssemblyVersion": "1.0.0.0",
+    "TestingAssemblyVersion": "1.0.0.0",
     "RepoUrl": "https://github.com/EvolvedXIV/lightmouse",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
-    "IsTestingExclusive": "True",
+    "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": 1796321337,
-    "DownloadLinkInstall": "https://github.com/EvolvedXIV/lightmouse/releases/download/v0.1.5.0-testing/Lightmouse.zip",
-    "DownloadLinkUpdate": "https://github.com/EvolvedXIV/lightmouse/releases/download/v0.1.5.0-testing/Lightmouse.zip",
-    "DownloadLinkTesting": "https://github.com/EvolvedXIV/lightmouse/releases/download/v0.1.5.0-testing/Lightmouse.zip",
+    "LastUpdate": 1796324010,
+    "DownloadLinkInstall": "https://github.com/EvolvedXIV/lightmouse/releases/download/v1.0.0.0/Lightmouse.zip",
+    "DownloadLinkUpdate": "https://github.com/EvolvedXIV/lightmouse/releases/download/v1.0.0.0/Lightmouse.zip",
+    "DownloadLinkTesting": "https://github.com/EvolvedXIV/lightmouse/releases/download/v1.0.0.0/Lightmouse.zip",
     "IconUrl": "https://raw.githubusercontent.com/EvolvedXIV/lightmouse/main/images/icon.png"
   }
 ]
