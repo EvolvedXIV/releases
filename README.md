@@ -17,6 +17,7 @@ The central plugin repository Dalamud reads for every EvolvedXIV plugin for FINA
 |---|---|
 | Party Icons Evolved | [EvolvedXIV/party-icons-evolved](https://github.com/EvolvedXIV/party-icons-evolved) |
 | Job Gauge Evolved | [EvolvedXIV/job-gauge-evolved](https://github.com/EvolvedXIV/job-gauge-evolved) |
+| Pearlbook (testing builds only) | [EvolvedXIV/pearlbook](https://github.com/EvolvedXIV/pearlbook) |
 
 ## How repo.json is maintained
 

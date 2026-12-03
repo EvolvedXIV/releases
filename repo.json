@@ -84,5 +84,30 @@
     "DownloadLinkInstall": "https://github.com/EvolvedXIV/Browsingway/releases/download/v1.7.5.0/BrowsingwayEvolved.zip",
     "DownloadLinkUpdate": "https://github.com/EvolvedXIV/Browsingway/releases/download/v1.7.5.0/BrowsingwayEvolved.zip",
     "DownloadLinkTesting": "https://github.com/EvolvedXIV/Browsingway/releases/download/v1.7.5.0/BrowsingwayEvolved.zip"
+  },
+  {
+    "Author": "EvolvedXIV",
+    "Name": "Pearlbook",
+    "Punchline": "A faster friend list, with extra capabilities. Research build.",
+    "Description": "Research build (Phase 0). It changes nothing in the game yet: it records how the vanilla Friend List loads, so the real features can be built on what the game actually does.\n\nOpen it with /pearlbook, then open your Friend List as usual.",
+    "Tags": [
+      "UI",
+      "Social",
+      "Friends"
+    ],
+    "InternalName": "Pearlbook",
+    "AssemblyVersion": "0.0.1.0",
+    "TestingAssemblyVersion": "0.0.1.0",
+    "RepoUrl": "https://github.com/EvolvedXIV/pearlbook",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "IsHide": "False",
+    "IsTestingExclusive": "True",
+    "DownloadCount": 0,
+    "LastUpdate": 1796263938,
+    "DownloadLinkInstall": "https://github.com/EvolvedXIV/pearlbook/releases/download/v0.0.1.0-testing/Pearlbook.zip",
+    "DownloadLinkUpdate": "https://github.com/EvolvedXIV/pearlbook/releases/download/v0.0.1.0-testing/Pearlbook.zip",
+    "DownloadLinkTesting": "https://github.com/EvolvedXIV/pearlbook/releases/download/v0.0.1.0-testing/Pearlbook.zip"
   }
 ]
