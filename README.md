@@ -19,6 +19,7 @@ The central plugin repository Dalamud reads for every EvolvedXIV plugin for FINA
 | Job Gauge Evolved | [EvolvedXIV/job-gauge-evolved](https://github.com/EvolvedXIV/job-gauge-evolved) |
 | Pearlbook (testing builds only) | [EvolvedXIV/pearlbook](https://github.com/EvolvedXIV/pearlbook) |
 | Lightmouse | [EvolvedXIV/lightmouse](https://github.com/EvolvedXIV/lightmouse) |
+| Always Be Casting (testing builds only) | [EvolvedXIV/always_be_casting](https://github.com/EvolvedXIV/always_be_casting) |
 
 ## How repo.json is maintained
 
