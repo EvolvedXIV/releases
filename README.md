@@ -31,7 +31,7 @@ then updates **only its own entry** here (adding it on the first release), using
 from that plugin repository. Text such as the punchline or description comes from the plugin's manifest, so
 change it there; a hand edit here is overwritten by the next release.
 
-To add a new plugin, follow "Adding a new plugin to the central repository" in the `dalamud-plugin` skill in
+To add a new plugin, follow "Adding a new plugin" in the `dalamud-plugin` skill's `workflow/release.md` in
 [EvolvedXIV/dalamud_reference](https://github.com/EvolvedXIV/dalamud_reference). In short: copy its templates into
 the new plugin repository and give that repository a `RELEASES_TOKEN` secret (a token with
 *Contents: Read and write* on this repository).
