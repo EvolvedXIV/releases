@@ -152,7 +152,7 @@
     ],
     "InternalName": "AlwaysBeCasting",
     "AssemblyVersion": "0.1.4.2",
-    "TestingAssemblyVersion": "0.1.7.0",
+    "TestingAssemblyVersion": "0.1.7.1",
     "RepoUrl": "https://github.com/EvolvedXIV/always_be_casting",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -163,6 +163,6 @@
     "LastUpdate": 1796941464,
     "DownloadLinkInstall": "https://github.com/EvolvedXIV/always_be_casting/releases/download/v0.1.4.2/AlwaysBeCasting.zip",
     "DownloadLinkUpdate": "https://github.com/EvolvedXIV/always_be_casting/releases/download/v0.1.4.2/AlwaysBeCasting.zip",
-    "DownloadLinkTesting": "https://github.com/EvolvedXIV/always_be_casting/releases/download/v0.1.7.0-testing/AlwaysBeCasting.zip"
+    "DownloadLinkTesting": "https://github.com/EvolvedXIV/always_be_casting/releases/download/v0.1.7.1-testing/AlwaysBeCasting.zip"
   }
 ]
